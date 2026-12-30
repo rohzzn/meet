@@ -1,5 +1,6 @@
 ![image](https://user-images.githubusercontent.com/47408756/141670583-9aedb326-7adf-4030-9b40-9e0224d1d2c0.png)
 
+<a href="https://buymeacoffee.com/rohzzn"><img src="https://raw.githubusercontent.com/rohzzn/.github/main/coffee.gif" width="262" alt="Buy me a coffee"></a>
 
 ## Features 
 * Authentication - Google, Slack, Microsoft
